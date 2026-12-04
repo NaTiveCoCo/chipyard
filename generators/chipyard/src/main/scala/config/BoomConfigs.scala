@@ -23,6 +23,12 @@ class NACCMediumBoomV3Config extends Config(
   new boom.v3.common.WithNMediumBooms(1) ++
   new chipyard.config.AbstractConfig)
 
+// M-Bitmap baseline: minimal 1-bit hardware physical-page bitmap on stock 8-PMP Medium BOOM V3.
+class NACC1bMediumBoomV3Config extends Config(
+  new boom.v3.common.WithNACC1bBoom ++
+  new boom.v3.common.WithNMediumBooms(1) ++
+  new chipyard.config.AbstractConfig)
+
 class LargeBoomV3Config extends Config(
   new boom.v3.common.WithNLargeBooms(1) ++                          // large boom config
   new chipyard.config.WithSystemBusWidth(128) ++
